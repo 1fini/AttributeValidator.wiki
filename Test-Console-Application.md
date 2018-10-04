@@ -1,6 +1,7 @@
 #Console App code to test the Puresharp.AttributeValidator NuGet features
 
-`using System;
+`
+using System;
 using System.ComponentModel.DataAnnotations;
 using System.ServiceModel;
 using Puresharp;
