@@ -1,14 +1,6 @@
 #Console App code to test the Puresharp.AttributeValidator NuGet features
 
-`
-using System;
-using System.ComponentModel.DataAnnotations;
-using System.ServiceModel;
-using Puresharp;
-
-namespace AttributeValidator
-{
-    class Program
+`class Program
     {
         static void Main(string[] args)
         {
@@ -26,7 +18,8 @@ namespace AttributeValidator
                 Console.WriteLine($"Error found : parameter {ex.Message} : {ex.InnerException.Message}");
             }
         }
-
+`
+`
         public class Toto
         {
             [OperationContract]
@@ -59,14 +52,15 @@ namespace AttributeValidator
                 Console.WriteLine($"Your address {email} has passed the check.");
             }
         }
-
+`
+`
         /// <summary>
         /// Defines a new attribute to use on the methods to be verfied
         /// </summary>
         public class CustomValidationAttribute : Attribute
         {
         }
-
+``
         /// <summary>
         /// Defines a new Weaver that can bind an aspect on an attribute
         /// </summary>
@@ -77,6 +71,4 @@ namespace AttributeValidator
                 validationAspect.Weave<Pointcut<CustomValidationAttribute>>();
             }
         }
-    }
-}
 `
