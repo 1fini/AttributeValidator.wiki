@@ -1,13 +1,7 @@
 # Console App code to test the Puresharp.AttributeValidator NuGet features
 
-`using System;
-using System.ComponentModel.DataAnnotations;
-using System.ServiceModel;
-using Puresharp;
-
-namespace AttributeValidator
-{
-    class Program
+`
+    public class Program
     {
         static void Main(string[] args)
         {
@@ -25,8 +19,9 @@ namespace AttributeValidator
                 Console.WriteLine($"Error found : parameter {ex.Message} : {ex.InnerException.Message}");
             }
         }
-
-        public class Toto
+    }
+`
+`       public class Toto
         {
             [OperationContract]
             public void Hello([EmailAddress] string email)
@@ -77,6 +72,5 @@ namespace AttributeValidator
             }
         }
     }
-}
-`
+ `
 
