@@ -1,8 +1,8 @@
 # Console App code to test the Puresharp.AttributeValidator NuGet features
 
-Il faut quelques lignes avant de pouvoir faire une page de code
+` 
 
-`       public class Toto
+public class Toto
         {
             [OperationContract]
             public void Hello([EmailAddress] string email)
