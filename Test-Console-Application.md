@@ -1,26 +1,5 @@
 # Console App code to test the Puresharp.AttributeValidator NuGet features
 
-`
-    public class Program
-    {
-        static void Main(string[] args)
-        {
-            try
-            {
-                var toto = new Toto();
-                //toto.Hello("toto");
-                //toto.Hi("toto@gmail.com");
-                //toto.AddPhone("+33676573012");
-                toto.AddEmailCheckOnCustomAttribute("toto@gmail.com");
-                toto.AddEmailCheckOnCustomAttribute("toto");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Error found : parameter {ex.Message} : {ex.InnerException.Message}");
-            }
-        }
-    }
-`
 `       public class Toto
         {
             [OperationContract]
