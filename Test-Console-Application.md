@@ -1,6 +1,6 @@
 # Console App code to test the Puresharp.AttributeValidator NuGet features
 
-`class Program
+    class Program
     {
         static void Main(string[] args)
         {
@@ -17,11 +17,11 @@
             {
                 Console.WriteLine($"Error found : parameter {ex.Message} : {ex.InnerException.Message}");
             }
-        }`
+        }
 
-` 
 
-public class Toto
+
+        public class Toto
         {
             [OperationContract]
             public void Hello([EmailAddress] string email)
@@ -72,5 +72,5 @@ public class Toto
             }
         }
     }
- `
+
 
